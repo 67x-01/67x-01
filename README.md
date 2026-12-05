@@ -19,3 +19,6 @@
 ### 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=67x-01&show_icons=true&theme=tokyonight)
+
+### HackerRank Stats
+https://hackerrank-badges.vercel.app/https://hackerrank-badges.vercel.app/67x01ifelse

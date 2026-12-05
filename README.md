@@ -1,24 +1,29 @@
-### Hello, I'm 67x-01 (if else) 👋
+# Merhaba, ben 67x-01 (if else) 👋
 
-🎮 I am a young game developer designing and building games using **Unity** and **C#**. My goal is to work as an engineer in major game studios in the future.
+🎮 Unity ve C# kullanarak oyun mekanikleri ve oynanış sistemleri geliştiriyorum. Gelecekte büyük oyun stüdyolarında mühendis olarak çalışma hedefim var.
 
-- 🕹️ I develop game mechanics, character controllers, and gameplay systems using **Unity & C#**.
-- 🌱 I am starting to learn **C++** to strengthen my core system programming skills.
-- 🎯 My goal: To publish my own original game prototypes and grow my portfolio.
+- 🕹️ Unity & C# ile karakter kontrolcüleri, oyun mekanikleri ve gameplay sistemleri geliştiriyorum.
+- 🌱 Sistem programlama becerilerimi güçlendirmek için C++ öğrenmeye başladım.
+- 🎯 Amacım: Orijinal oyun prototipleri yayınlamak ve portföyümü büyütmek.
 
----
+## 🛠️ Teknolojiler
 
-### 🛠️ Technologies & Tools I Use
+![Unity](https://img.shields.io/badge/Unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+## 📊 GitHub Rozetleri
 
----
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=67x-01&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub İstatistikleri" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=67x-01&theme=tokyonight&hide_border=true" alt="GitHub Seri İstatistikleri" />
+</p>
 
-### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=67x-01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="En Çok Kullanılan Diller" />
+  <img src="https://github-profile-trophy.vercel.app/?username=67x-01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&row=1" alt="GitHub Kupaları" />
+</p>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=67x-01&show_icons=true&theme=tokyonight)
+## 🏅 HackerRank
 
-### HackerRank Stats
-![Hackerrank badges](https://hackerrank-badges.vercel.app/67x01ifelse)
+![HackerRank Rozetleri](https://hackerrank-badges.vercel.app/67x01ifelse)

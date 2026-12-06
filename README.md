@@ -1,6 +1,6 @@
 # Hi, I'm 67x-01 (if else) 👋
 
-🎮 I develop game mechanics and gameplay systems using Unity and C#. My goal is to work as an engineer at leading game studios in the future.
+🎮 I develop game mechanics and gameplay systems using Unity and C#. My goal is to become an engineer at a leading game studio.
 
 - 🕹️ Building character controllers, game mechanics, and gameplay systems with Unity & C#.
 - 🌱 Learning C++ to strengthen my systems programming skills.
@@ -14,38 +14,12 @@
 
 ## 📊 GitHub
 
-<p align="center">
-  <a href="https://github.com/67x-01">
-    <img src="https://img.shields.io/badge/GitHub-67x-01-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-  </a>
-  <a href="https://github.com/67x-01?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore-4078c0?style=for-the-badge&logo=git&logoColor=white" alt="Repositories" />
-  </a>
-  <a href="https://github.com/67x-01?tab=stars">
-    <img src="https://img.shields.io/badge/Stars-View-f39c12?style=for-the-badge&logo=starship&logoColor=white" alt="Stars" />
-  </a>
-</p>
+![GitHub followers](https://img.shields.io/github/followers/67x-01?label=Followers&style=for-the-badge&logo=github)
+![67x-01 repository stars](https://img.shields.io/github/stars/67x-01/67x-01?label=Profile%20repository%20stars&style=for-the-badge&logo=github)
+![67x01ifelse repository stars](https://img.shields.io/github/stars/67x-01/67x01ifelse?label=Game%20repository%20stars&style=for-the-badge&logo=github)
 
-## 🏆 GitHub Trophies
+## 🏅 HackerRank Awards
 
-<p align="center">
-  <a href="https://github.com/67x-01">
-    <img src="https://github-profile-trophy.vercel.app/?username=67x-01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&margin-h=8&row=1&column=6" alt="GitHub Trophies" />
-  </a>
-</p>
+![HackerRank badges](https://hackerrank-badges.vercel.app/67x01ifelse)
 
-## 📈 GitHub Activity
-
-<p align="center">
-  <a href="https://github.com/67x-01">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=67x-01&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
-  </a>
-</p>
-
-## 🏅 HackerRank
-
-<p align="center">
-  <a href="https://www.hackerrank.com/profile/67x01ifelse">
-    <img src="https://img.shields.io/badge/HackerRank-67x01ifelse-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank Profile" />
-  </a>
-</p>
+![HackerRank profile](https://img.shields.io/badge/HackerRank-67x01ifelse-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)

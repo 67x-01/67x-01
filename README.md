@@ -25,3 +25,9 @@
 <p align="left">
   <img src="https://hackerrank-badges.vercel.app/67x01ifelse" alt="HackerRank Badges" />
 </p>
+
+## 👀 Profile Views
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=67x-01&label=Profile%20Views&color=4078c0&style=for-the-badge" alt="Profile Views" />
+</p>

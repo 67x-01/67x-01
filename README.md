@@ -21,17 +21,18 @@
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=67x-01&layout=donut&theme=tokyonight&hide_border=true&langs_count=6" alt="En çok kullandığım diller" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=67x-01&theme=tokyonight" alt="Depolara göre diller" />
 </p>
 
 <details>
   <summary>🏆 GitHub kupalarımı göster</summary>
   <br />
   <p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=67x-01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub kupaları" />
+    <img src="https://github-profile-trophy.vercel.app/?username=67x-01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub kupaları" />
   </p>
 </details>
 
-### 📈 Katkı grafiğim
+## 📈 Katkı grafiğim
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=67x-01&theme=tokyo-night&hide_border=true" alt="GitHub katkı etkinliği grafiği" />
@@ -39,6 +40,12 @@
 
 ## 🏅 HackerRank
 
-[![HackerRank Rozetleri](https://hackerrank-badges.vercel.app/67x01ifelse)](https://www.hackerrank.com/profile/67x01ifelse)
+<p align="center">
+  <a href="https://www.hackerrank.com/profile/67x01ifelse">
+    <img src="https://img.shields.io/badge/HackerRank-67x01ifelse-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank profili" />
+  </a>
+</p>
 
-[HackerRank profilimi ziyaret et](https://www.hackerrank.com/profile/67x01ifelse)
+<p align="center">
+  <a href="https://www.hackerrank.com/profile/67x01ifelse"><strong>HackerRank profilimi ziyaret et →</strong></a>
+</p>

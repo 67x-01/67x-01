@@ -12,16 +12,29 @@
 ![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-## 📊 GitHub Rozetleri
+## 📊 GitHub İstatistiklerim
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=67x-01&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub İstatistikleri" />
-  <img src="https://streak-stats.demolab.com/?user=67x-01&theme=tokyonight&hide_border=true" alt="GitHub Seri İstatistikleri" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=67x-01&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub istatistikleri" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=67x-01&theme=tokyonight&hide_border=true" alt="GitHub katkı serisi" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=67x-01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="En Çok Kullanılan Diller" />
-  <img src="https://github-profile-trophy.vercel.app/?username=67x-01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&row=1" alt="GitHub Kupaları" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=67x-01&layout=donut&theme=tokyonight&hide_border=true&langs_count=6" alt="En çok kullandığım diller" />
+</p>
+
+<details>
+  <summary>🏆 GitHub kupalarımı göster</summary>
+  <br />
+  <p align="center">
+    <img src="https://github-profile-trophy.vercel.app/?username=67x-01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub kupaları" />
+  </p>
+</details>
+
+### 📈 Katkı grafiğim
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=67x-01&theme=tokyo-night&hide_border=true" alt="GitHub katkı etkinliği grafiği" />
 </p>
 
 ## 🏅 HackerRank

@@ -16,7 +16,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=67x-01&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub İstatistikleri" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=67x-01&theme=tokyonight&hide_border=true" alt="GitHub Seri İstatistikleri" />
+  <img src="https://streak-stats.demolab.com/?user=67x-01&theme=tokyonight&hide_border=true" alt="GitHub Seri İstatistikleri" />
 </p>
 
 <p align="center">
@@ -26,4 +26,6 @@
 
 ## 🏅 HackerRank
 
-![HackerRank Rozetleri](https://hackerrank-badges.vercel.app/67x01ifelse)
+[![HackerRank Rozetleri](https://hackerrank-badges.vercel.app/67x01ifelse)](https://www.hackerrank.com/profile/67x01ifelse)
+
+[HackerRank profilimi ziyaret et](https://www.hackerrank.com/profile/67x01ifelse)

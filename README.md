@@ -12,14 +12,15 @@
 ![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-## 📊 GitHub
+## 📊 GitHub Achievements
 
-![GitHub followers](https://img.shields.io/github/followers/67x-01?label=Followers&style=for-the-badge&logo=github)
-![67x-01 repository stars](https://img.shields.io/github/stars/67x-01/67x-01?label=Profile%20repository%20stars&style=for-the-badge&logo=github)
-![67x01ifelse repository stars](https://img.shields.io/github/stars/67x-01/67x01ifelse?label=Game%20repository%20stars&style=for-the-badge&logo=github)
+![GitHub followers](https://img.shields.io/github/followers/67x-01?label=Followers&style=for-the-badge&logo=github&logoColor=white)
+![Profile repository stars](https://img.shields.io/github/stars/67x-01/67x-01?label=Stars&style=for-the-badge&logo=github&logoColor=white)
 
-## 🏅 HackerRank Awards
+## 🏅 HackerRank
 
-![HackerRank badges](https://hackerrank-badges.vercel.app/67x01ifelse)
+![HackerRank](https://img.shields.io/badge/HACKERRANK-67x01ifelse-FFFFFF?style=for-the-badge&logo=hackerrank&logoColor=FFFFFF&labelColor=2EC866)
 
-![HackerRank profile](https://img.shields.io/badge/HackerRank-67x01ifelse-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)
+<p align="left">
+  <img src="https://hackerrank-badges.vercel.app/67x01ifelse" alt="HackerRank Badges" />
+</p>

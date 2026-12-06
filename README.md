@@ -12,30 +12,18 @@
 ![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-## 📊 GitHub İstatistiklerim
+## 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=67x-01&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub istatistikleri" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=67x-01&theme=tokyonight&hide_border=true" alt="GitHub katkı serisi" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=67x-01&layout=donut&theme=tokyonight&hide_border=true&langs_count=6" alt="En çok kullandığım diller" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=67x-01&theme=tokyonight" alt="Depolara göre diller" />
-</p>
-
-<details>
-  <summary>🏆 GitHub kupalarımı göster</summary>
-  <br />
-  <p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=67x-01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub kupaları" />
-  </p>
-</details>
-
-## 📈 Katkı grafiğim
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=67x-01&theme=tokyo-night&hide_border=true" alt="GitHub katkı etkinliği grafiği" />
+  <a href="https://github.com/67x-01">
+    <img src="https://img.shields.io/badge/GitHub-67x-01-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profili" />
+  </a>
+  <a href="https://github.com/67x-01?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-İncele-4078c0?style=for-the-badge&logo=git&logoColor=white" alt="GitHub depoları" />
+  </a>
+  <a href="https://github.com/67x-01?tab=stars">
+    <img src="https://img.shields.io/badge/Stars-Görüntüle-f39c12?style=for-the-badge&logo=starship&logoColor=white" alt="GitHub yıldızları" />
+  </a>
 </p>
 
 ## 🏅 HackerRank

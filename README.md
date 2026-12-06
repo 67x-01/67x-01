@@ -8,18 +8,19 @@
 
 ## 🛠️ Technologies
 
-![Unity](https://img.shields.io/badge/Unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/Unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+  <img src="https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+</p>
 
-## 📊 GitHub Achievements
+## 📊 GitHub & HackerRank
 
-![GitHub followers](https://img.shields.io/github/followers/67x-01?label=Followers&style=for-the-badge&logo=github&logoColor=white)
-![Profile repository stars](https://img.shields.io/github/stars/67x-01/67x-01?label=Stars&style=for-the-badge&logo=github&logoColor=white)
-
-## 🏅 HackerRank
-
-![HackerRank](https://img.shields.io/badge/HACKERRANK-67x01ifelse-FFFFFF?style=for-the-badge&logo=hackerrank&logoColor=FFFFFF&labelColor=2EC866)
+<p align="left">
+  <img src="https://img.shields.io/github/followers/67x-01?label=GitHub%20Followers&style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=4078c0" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/67x-01/67x-01?label=Stars&style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=f39c12" alt="Repository Stars" />
+  <img src="https://img.shields.io/badge/HackerRank-67x01ifelse-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=181717" alt="HackerRank Profile" />
+</p>
 
 <p align="left">
   <img src="https://hackerrank-badges.vercel.app/67x01ifelse" alt="HackerRank Badges" />

@@ -3,15 +3,15 @@
 🎮 I develop game mechanics and gameplay systems using Unity and C#. My goal is to become an engineer at a leading game studio.
 
 - 🕹️ Building character controllers, game mechanics, and gameplay systems with Unity & C#.
-- 🌱 Learning C++ to strengthen my systems programming skills.
+- 🌱 Currently learning Python and C# to improve my software development skills.
 - 🎯 Goal: Publish original game prototypes and grow my portfolio.
 
 ## 🛠️ Technologies
 
 <p align="left">
   <img src="https://img.shields.io/badge/Unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+  <img src="https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
 </p>
 
 ## 📊 GitHub & HackerRank

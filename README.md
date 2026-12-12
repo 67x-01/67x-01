@@ -14,17 +14,11 @@
   <img src="https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
 </p>
 
-## 📊 GitHub & HackerRank
+## 📊 GitHub
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/67x-01?label=GitHub%20Followers&style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=4078c0" alt="GitHub Followers" />
   <img src="https://img.shields.io/github/stars/67x-01/67x-01?label=Stars&style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=f39c12" alt="Repository Stars" />
-  <img src="https://img.shields.io/badge/HackerRank-67x01ifelse-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=181717" alt="HackerRank Profile" />
-</p>
-
-<p align="left">
-  <img src="https://hackerrank-badges.vercel.app/67x01ifelse" alt="HackerRank Badges" />
-</p>
 
 ## 👀 Profile Views
 
